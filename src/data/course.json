@@ -1,0 +1,143 @@
+[
+  {
+    "id": 1,
+    "name": "HTML",
+    "description": "Html course description",
+    "numberOfLessons": 30,
+    "price": 15,
+    "category": "frontend",
+    "isFree": false
+  },
+  {
+    "id": 2,
+    "name": "CSS",
+    "description": "css course description",
+    "numberOfLessons": 60,
+    "price": 35,
+    "category": "frontend",
+    "isFree": false
+  },
+  {
+    "id": 3,
+    "name": "JS",
+    "description": "js course description",
+    "numberOfLessons": 80,
+    "price": 50,
+    "category": "frontend",
+    "isFree": false
+  },
+  {
+    "id": 4,
+    "name": "ReactJs",
+    "description": "reactJs course description",
+    "numberOfLessons": 40,
+    "price": 70,
+    "category": "frontend",
+    "isFree": false
+  },
+  {
+    "id": 5,
+    "name": "Git",
+    "numberOfLessons": 20,
+    "price": 15,
+    "category": "tools",
+    "isFree": false
+  },
+  {
+    "id": 6,
+    "name": "GitHub",
+    "numberOfLessons": 25,
+    "price": 20,
+    "category": "tools",
+    "isFree": false
+  },
+  {
+    "id": 7,
+    "name": "TypeScript",
+    "numberOfLessons": 40,
+    "price": 30,
+    "category": "frontend",
+    "isFree": false
+  },
+  {
+    "id": 8,
+    "name": "GulpJs",
+    "numberOfLessons": 20,
+    "price": 15,
+    "category": "tools",
+    "isFree": false
+  },
+  {
+    "id": 9,
+    "name": "Tailwind CSS",
+    "numberOfLessons": 35,
+    "price": 0,
+    "category": "frontend",
+    "isFree": true
+  },
+  {
+    "id": 10,
+    "name": "Next.js",
+    "numberOfLessons": 55,
+    "price": 85,
+    "category": "frontend",
+    "isFree": false
+  },
+  {
+    "id": 11,
+    "name": "Node.js",
+    "numberOfLessons": 70,
+    "price": 75,
+    "category": "backend",
+    "isFree": false
+  },
+  {
+    "id": 12,
+    "name": "Express.js",
+    "numberOfLessons": 45,
+    "price": 40,
+    "category": "backend",
+    "isFree": false
+  },
+  {
+    "id": 13,
+    "name": "MongoDB",
+    "numberOfLessons": 35,
+    "price": 0,
+    "category": "database",
+    "isFree": true
+  },
+  {
+    "id": 14,
+    "name": "PostgreSQL",
+    "numberOfLessons": 50,
+    "price": 45,
+    "category": "database",
+    "isFree": false
+  },
+  {
+    "id": 15,
+    "name": "Docker",
+    "numberOfLessons": 30,
+    "price": 55,
+    "category": "tools",
+    "isFree": false
+  },
+  {
+    "id": 16,
+    "name": "Rest APIs",
+    "numberOfLessons": 42,
+    "price": 60,
+    "category": "backend",
+    "isFree": false
+  },
+  {
+    "id": 17,
+    "name": "Spring boot",
+    "numberOfLessons": 0,
+    "price": 0,
+    "category": "backend",
+    "isFree": true
+  }
+  
+]
