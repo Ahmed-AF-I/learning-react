@@ -1,7 +1,10 @@
+import { Route, Routes } from 'react-router'
 import './App.css'
-import Home from './components/home'
 import Footer from './components/layout/footer'
 import Header from './components/layout/header'
+import About from './pages/About-page'
+import Courses from './pages/Courses-page'
+import Home from './pages/home-page'
 
 
 function App() {
@@ -10,7 +13,11 @@ function App() {
     <>
       <main className="min-h-screen flex flex-col">
         <Header />
-        <Home />
+        <Routes>
+          <Route path='/' element={ <Home /> } />
+          <Route path='/about' element={ <About /> } />
+          <Route path='/courses' element={ <Courses /> } />
+        </Routes>
         <Footer />
       </main>
     </>

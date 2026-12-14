@@ -1,14 +1,13 @@
-import Cards from "./cards";
+import Cards from "../components/cards";
 import coursesData from "../data/course.json";
-import Stats from "./courseStatus";
-import Counter from "./Counter";
-import NamePreview from "./NamePreview";
+import Stats from "../components/courseStatus";
 import { useState } from "react";
-import FilterBar from "./layout/filteration";
+import FilterBar from "../components/layout/filteration";
 
 type FilterType = "all" | "free" | "paid";
 
-const Home = () => {
+const CoursesPage = () => {
+
   const filteredCourses = coursesData;
 
   const [search, setSearch] = useState("");
@@ -20,7 +19,7 @@ const Home = () => {
     if (typeFilter === "paid" && course.price === 0) return false;
     return true;
   });
-
+  
   return (
     <>
       <div className="w-[90%] flex justify-center mx-auto">
@@ -49,15 +48,8 @@ const Home = () => {
           ))}
         </div>
       </div>
-
-      <div className="flex justify-center ">
-        <Counter />
-      </div>
-      <div className="flex justify-center ">
-        <NamePreview />
-      </div>
     </>
-  );
-};
+  )
+}
 
-export default Home;
+export default CoursesPage;
