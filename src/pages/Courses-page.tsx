@@ -37,6 +37,7 @@ const CoursesPage = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {allFilter.map((course) => (
             <Cards
+              id={course.id}
               key={course.id}
               name={course.name}
               category={course.category}

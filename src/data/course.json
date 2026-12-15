@@ -2,7 +2,7 @@
   {
     "id": 1,
     "name": "HTML",
-    "description": "Html course description",
+    "description": "Learn the fundamentals of HTML5, semantic markup, and building accessible web structures. Master forms, tables, and modern HTML APIs for creating robust web pages.",
     "numberOfLessons": 30,
     "price": 15,
     "category": "frontend",
@@ -11,7 +11,7 @@
   {
     "id": 2,
     "name": "CSS",
-    "description": "css course description",
+    "description": "Master CSS3 including Flexbox, Grid, animations, and responsive design. Learn modern layout techniques and create beautiful, adaptive user interfaces.",
     "numberOfLessons": 60,
     "price": 35,
     "category": "frontend",
@@ -19,8 +19,8 @@
   },
   {
     "id": 3,
-    "name": "JS",
-    "description": "js course description",
+    "name": "JavaScript",
+    "description": "Complete JavaScript course covering ES6+, DOM manipulation, async programming, and modern JS patterns. Build interactive web applications from scratch.",
     "numberOfLessons": 80,
     "price": 50,
     "category": "frontend",
@@ -28,8 +28,8 @@
   },
   {
     "id": 4,
-    "name": "ReactJs",
-    "description": "reactJs course description",
+    "name": "React.js",
+    "description": "Build modern user interfaces with React. Learn components, hooks, state management, and best practices for scalable frontend applications.",
     "numberOfLessons": 40,
     "price": 70,
     "category": "frontend",
@@ -38,6 +38,7 @@
   {
     "id": 5,
     "name": "Git",
+    "description": "Master version control with Git. Learn branching, merging, rebasing, and collaborative workflows essential for professional development.",
     "numberOfLessons": 20,
     "price": 15,
     "category": "tools",
@@ -46,6 +47,7 @@
   {
     "id": 6,
     "name": "GitHub",
+    "description": "Learn to collaborate effectively using GitHub. Master pull requests, issues, actions, and repository management for team projects.",
     "numberOfLessons": 25,
     "price": 20,
     "category": "tools",
@@ -54,6 +56,7 @@
   {
     "id": 7,
     "name": "TypeScript",
+    "description": "Add static typing to your JavaScript projects. Learn interfaces, generics, and advanced type system features for safer, maintainable code.",
     "numberOfLessons": 40,
     "price": 30,
     "category": "frontend",
@@ -61,7 +64,8 @@
   },
   {
     "id": 8,
-    "name": "GulpJs",
+    "name": "Gulp.js",
+    "description": "Automate your development workflow with Gulp. Learn task automation, file optimization, and build process management.",
     "numberOfLessons": 20,
     "price": 15,
     "category": "tools",
@@ -70,6 +74,7 @@
   {
     "id": 9,
     "name": "Tailwind CSS",
+    "description": "Build modern websites rapidly with utility-first CSS. Learn responsive design, custom configurations, and component patterns with Tailwind.",
     "numberOfLessons": 35,
     "price": 0,
     "category": "frontend",
@@ -78,6 +83,7 @@
   {
     "id": 10,
     "name": "Next.js",
+    "description": "Full-stack React framework for production. Learn SSR, SSG, API routes, and deployment strategies for modern web applications.",
     "numberOfLessons": 55,
     "price": 85,
     "category": "frontend",
@@ -86,6 +92,7 @@
   {
     "id": 11,
     "name": "Node.js",
+    "description": "Server-side JavaScript with Node.js. Learn event-driven architecture, Express integration, and building scalable backend services.",
     "numberOfLessons": 70,
     "price": 75,
     "category": "backend",
@@ -94,6 +101,7 @@
   {
     "id": 12,
     "name": "Express.js",
+    "description": "Fast, unopinionated web framework for Node.js. Learn routing, middleware, authentication, and RESTful API development.",
     "numberOfLessons": 45,
     "price": 40,
     "category": "backend",
@@ -102,6 +110,7 @@
   {
     "id": 13,
     "name": "MongoDB",
+    "description": "NoSQL database for modern applications. Learn document modeling, aggregation pipelines, and scaling strategies with MongoDB.",
     "numberOfLessons": 35,
     "price": 0,
     "category": "database",
@@ -110,6 +119,7 @@
   {
     "id": 14,
     "name": "PostgreSQL",
+    "description": "Advanced open-source relational database. Learn complex queries, indexing, transactions, and performance optimization.",
     "numberOfLessons": 50,
     "price": 45,
     "category": "database",
@@ -118,6 +128,7 @@
   {
     "id": 15,
     "name": "Docker",
+    "description": "Containerize your applications with Docker. Learn images, containers, volumes, and Docker Compose for development and deployment.",
     "numberOfLessons": 30,
     "price": 55,
     "category": "tools",
@@ -125,7 +136,8 @@
   },
   {
     "id": 16,
-    "name": "Rest APIs",
+    "name": "REST APIs",
+    "description": "Design and build robust RESTful APIs. Learn HTTP methods, status codes, authentication, versioning, and API documentation standards.",
     "numberOfLessons": 42,
     "price": 60,
     "category": "backend",
@@ -133,11 +145,11 @@
   },
   {
     "id": 17,
-    "name": "Spring boot",
-    "numberOfLessons": 0,
+    "name": "Spring Boot",
+    "description": "Java-based framework for enterprise applications. Learn dependency injection, Spring MVC, data access, and microservices architecture.",
+    "numberOfLessons": 65,
     "price": 0,
     "category": "backend",
     "isFree": true
   }
-  
 ]
