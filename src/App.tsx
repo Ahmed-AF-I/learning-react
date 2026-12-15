@@ -16,7 +16,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/courses" element={<Courses />} />
-          <Route path="/error" element={<NotFounded />} />
+          <Route path="*" element={<NotFounded />} />
         </Routes>
         <Footer />
       </main>

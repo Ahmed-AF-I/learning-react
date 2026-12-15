@@ -1,3 +1,4 @@
+import { FaceSlightlyFrowning } from "lucide-react";
 import { Link } from "react-router";
 
 const NotFounded = () => {
@@ -8,7 +9,8 @@ const NotFounded = () => {
           404
         </h1>
 
-        <p className="text-2xl text-[#6b7280] font-medium">Page Not Found</p>
+        <p className="flex justify-center items-center gap-2 text-2xl text-[#6b7280] font-medium">Page you are loocking for is Not Found <FaceSlightlyFrowning size={50} className="text-gray-500" /></p>
+        
 
         <Link
           to="/"
