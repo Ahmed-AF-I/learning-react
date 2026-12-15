@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { Link } from "react-router";
 
 type CardProps = {
+  id: number;
   name: string;
   description?: string;
   numberOfLessons: number;
@@ -10,8 +11,8 @@ type CardProps = {
 };
 
 const Cards = ({
+  id,
   name,
-  description,
   numberOfLessons = 0,
   price = 0,
   category,
@@ -25,8 +26,6 @@ const Cards = ({
   const couresPrice = price === 0 ? "Free" : `${price} $`;
   const isSpecialCourse = name === "Spring boot" || name === "MongoDB" || name === "HTML";
 
-  const [isDescription, setDescription] = useState(false);
-  console.log(description);
 
   return (
     <div className="card-style">
@@ -60,26 +59,7 @@ const Cards = ({
       </section>
 
       <section className="flex-1 flex flex-col items-center rounded-md p-2 space-y-3">
-        <div>
-          {description && (
-            <button
-              type="button"
-              className="show-hide-button"
-              onClick={() => {
-                setDescription(!isDescription);
-              }}
-            >
-              {isDescription ? "Hide Description" : "Show Description"}
-            </button>
-          )}
-        </div>
-        
-        {isDescription && description && (
-          <div className="description">
-            {description}
-          </div>
-        )}
-        
+        <Link to={`/courses/${id}`} className="bg-lime-300 text-gray-600 py-2 px-10 rounded-2xl transition-all duration-300 hover:bg-lime-400 hover:font-bold">View courses</Link>
       </section>
     </div>
   );

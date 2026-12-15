@@ -2,7 +2,7 @@ import Cards from "../components/cards";
 import coursesData from "../data/course.json";
 import Stats from "../components/courseStatus";
 import { useState } from "react";
-import FilterBar from "../components/layout/filteration";
+import FilterBar from "../context/filteration";
 
 type FilterType = "all" | "free" | "paid";
 
@@ -37,6 +37,7 @@ const CoursesPage = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {allFilter.map((course) => (
             <Cards
+              id={course.id}
               key={course.id}
               name={course.name}
               category={course.category}
