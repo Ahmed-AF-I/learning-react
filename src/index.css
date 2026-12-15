@@ -52,7 +52,7 @@
     }
 
     .filter-container {
-        @apply flex gap-2 mx-auto p-6 rounded-xl mt-3 border-t-4 shadow-md border-t-teal-700
+        @apply w-[64.5%] flex gap-2 mx-auto p-6 rounded-xl mt-3 border-t-4 shadow-md border-t-teal-700
     }
 
     .search-container {

@@ -1,24 +1,29 @@
 import { Route, Routes } from "react-router";
 import "./App.css";
-import Footer from "./components/layout/footer";
-import Header from "./components/layout/header";
+import MasterLayout from "./components/layout/master-lyout";
 import About from "./pages/About-page";
 import Courses from "./pages/Courses-page";
 import Home from "./pages/home-page";
 import NotFounded from "./pages/not-founded-page";
+import Login from "./pages/login-page";
+import SimpleLayout from "./components/layout/simple-layout";
 
 function App() {
   return (
     <>
-      <main className="min-h-screen flex flex-col">
-        <Header />
+      <main>
         <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/courses" element={<Courses />} />
-          <Route path="*" element={<NotFounded />} />
+          <Route element={<MasterLayout />}>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/courses" element={<Courses />} />
+          </Route>
+
+          <Route element={<SimpleLayout />}>
+            <Route path="/login" element={<Login />} />
+            <Route path="*" element={<NotFounded />} />
+          </Route>
         </Routes>
-        <Footer />
       </main>
     </>
   );
