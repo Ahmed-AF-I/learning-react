@@ -68,5 +68,9 @@
     .search-button-style {
         @apply flex justify-end items-center mt-10 bg-blue-300 px-4 rounded-xl text-gray-700 font-bold
     }
+    .nav-link-is-active {
+        @apply transition-all duration-200 bg-mauve-600 font-bold text-amber-50 px-3 rounded-xl
+        
+    }
     
 }

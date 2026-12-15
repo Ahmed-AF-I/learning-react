@@ -1,12 +1,20 @@
-import { Link } from "react-router"
+import { NavLink } from "react-router"
+
+type NavLinkProps = {
+  isActive: boolean;
+}
 
 const Navbar = () => {
+
+  const navLinkClass = ({ isActive }: NavLinkProps): string => 
+    isActive ? "nav-link-is-active" : "";
+  
   return (
     <>
       <section className="space-x-4 text-gray-400 text-[17px]">
-        <Link to={'/'}>Home</Link>
-        <Link to={'/courses'}>Courses</Link>
-        <Link to={'/about'}>About</Link>
+        <NavLink to={'/'} className={navLinkClass}>Home</NavLink>
+        <NavLink to={'/courses'} className={navLinkClass}>Courses</NavLink>
+        <NavLink to={'/about'} className={navLinkClass}>About</NavLink>
       </section>
     </>
   )
