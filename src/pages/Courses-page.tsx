@@ -1,7 +1,7 @@
 import Cards from "../components/cards";
 import coursesData from "../data/course.json";
 import Stats from "../components/courseStatus";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import FilterBar from "../context/filteration";
 
 type FilterType = "all" | "free" | "paid";
@@ -19,6 +19,10 @@ const CoursesPage = () => {
     if (typeFilter === "paid" && course.price === 0) return false;
     return true;
   });
+
+  useEffect(() => {
+    document.title = search === "" ? "Courses" : `Search for: ${search}`
+  }, [search]);
   
   return (
     <>
