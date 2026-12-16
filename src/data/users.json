@@ -1,0 +1,150 @@
+[
+  {
+    "id": 1,
+    "name": "Ahmed Hassan",
+    "email": "ahmed.hassan@example.com",
+    "password": "password123",
+    "role": "student",
+    "avatar": "https://i.pravatar.cc/150?img=1",
+    "joinDate": "2024-01-15",
+    "isActive": true,
+    "enrolledCourses": [1, 3, 9],
+    "progress": {
+      "completedLessons": 45,
+      "totalLessons": 110
+    }
+  },
+  {
+    "id": 2,
+    "name": "Sara Mohamed",
+    "email": "sara.mohamed@example.com",
+    "password": "securepass456",
+    "role": "student",
+    "avatar": "https://i.pravatar.cc/150?img=5",
+    "joinDate": "2024-02-20",
+    "isActive": true,
+    "enrolledCourses": [2, 4, 7, 10],
+    "progress": {
+      "completedLessons": 120,
+      "totalLessons": 205
+    }
+  },
+  {
+    "id": 3,
+    "name": "Omar Khaled",
+    "email": "omar.khaled@example.com",
+    "password": "omar2024pass",
+    "role": "instructor",
+    "avatar": "https://i.pravatar.cc/150?img=3",
+    "joinDate": "2023-11-10",
+    "isActive": true,
+    "enrolledCourses": [],
+    "teachingCourses": [1, 2, 3],
+    "bio": "Senior Frontend Developer with 8+ years of experience in React and TypeScript."
+  },
+  {
+    "id": 4,
+    "name": "Fatima Ali",
+    "email": "fatima.ali@example.com",
+    "password": "fatimaSecure789",
+    "role": "student",
+    "avatar": "https://i.pravatar.cc/150?img=9",
+    "joinDate": "2024-03-05",
+    "isActive": false,
+    "enrolledCourses": [5, 6],
+    "progress": {
+      "completedLessons": 15,
+      "totalLessons": 45
+    }
+  },
+  {
+    "id": 5,
+    "name": "Youssef Ibrahim",
+    "email": "youssef.ibrahim@example.com",
+    "password": "youssefPass2024",
+    "role": "admin",
+    "avatar": "https://i.pravatar.cc/150?img=13",
+    "joinDate": "2023-08-01",
+    "isActive": true,
+    "permissions": ["manage_users", "manage_courses", "view_analytics"],
+    "lastLogin": "2024-12-15T09:30:00Z"
+  },
+  {
+    "id": 6,
+    "name": "Layla Mahmoud",
+    "email": "layla.mahmoud@example.com",
+    "password": "laylaPass123",
+    "role": "student",
+    "avatar": "https://i.pravatar.cc/150?img=16",
+    "joinDate": "2024-04-12",
+    "isActive": true,
+    "enrolledCourses": [11, 12, 13],
+    "progress": {
+      "completedLessons": 80,
+      "totalLessons": 155
+    },
+    "preferences": {
+      "language": "ar",
+      "theme": "light",
+      "notifications": true
+    }
+  },
+  {
+    "id": 7,
+    "name": "Karim Adel",
+    "email": "karim.adel@example.com",
+    "password": "karimSecure456",
+    "role": "instructor",
+    "avatar": "https://i.pravatar.cc/150?img=20",
+    "joinDate": "2024-01-20",
+    "isActive": true,
+    "enrolledCourses": [],
+    "teachingCourses": [11, 12, 16],
+    "bio": "Backend Developer specializing in Node.js and Microservices Architecture."
+  },
+  {
+    "id": 8,
+    "name": "Nour El-Sayed",
+    "email": "nour.elsayed@example.com",
+    "password": "nourPass789",
+    "role": "student",
+    "avatar": "https://i.pravatar.cc/150?img=25",
+    "joinDate": "2024-05-18",
+    "isActive": true,
+    "enrolledCourses": [9, 14],
+    "progress": {
+      "completedLessons": 25,
+      "totalLessons": 85
+    }
+  },
+  {
+    "id": 9,
+    "name": "Hassan Mostafa",
+    "email": "hassan.mostafa@example.com",
+    "password": "hassanPass2024",
+    "role": "student",
+    "avatar": "https://i.pravatar.cc/150?img=30",
+    "joinDate": "2024-06-01",
+    "isActive": true,
+    "enrolledCourses": [15, 16, 17],
+    "progress": {
+      "completedLessons": 10,
+      "totalLessons": 137
+    }
+  },
+  {
+    "id": 10,
+    "name": "Mariam Samy",
+    "email": "mariam.samy@example.com",
+    "password": "mariamSecure123",
+    "role": "student",
+    "avatar": "https://i.pravatar.cc/150?img=32",
+    "joinDate": "2024-07-22",
+    "isActive": false,
+    "enrolledCourses": [4],
+    "progress": {
+      "completedLessons": 5,
+      "totalLessons": 40
+    }
+  }
+]
