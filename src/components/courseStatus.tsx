@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+
 type Course = {
   id: number;
   name: string;
@@ -12,7 +14,7 @@ type StatsProps = {
 };
 
 const CourseStatus = ({ courses }: StatsProps) => {
-  const total = courses.length;
+  const totalCourses = courses.length;
   const freeCourses = courses.filter((course) => course.isFree ?? true).length;
   const isSpecial = courses.filter(
     (course) => course.name === "Spring boot" || course.name === "MongoDB" || course.name === "HTML",
@@ -25,11 +27,16 @@ const CourseStatus = ({ courses }: StatsProps) => {
 
   const paidCourse = isPaid.length;
   const specialCourses = isSpecial.length;
+
+  useEffect(() => {
+    document.title = `Total(${totalCourses})`
+  },[totalCourses])
+  
   return (
     <>
       <main className="course-status flex justify-evenly pt-2 mt-2 gap-x-10">
         <section className="status-box-style">
-          <span className="text-2xl text-cyan-600">{total}</span>
+          <span className="text-2xl text-cyan-600">{totalCourses}</span>
           <span className="text-xs">Total Course</span>
         </section>
         <section className="status-box-style">
