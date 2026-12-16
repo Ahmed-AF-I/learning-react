@@ -8,6 +8,7 @@ import NotFounded from "./pages/not-founded-page";
 import Login from "./pages/login-page";
 import SimpleLayout from "./components/layout/simple-layout";
 import CourseDetails from "./pages/course-details";
+import Users from "./pages/user-page";
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
             <Route path="/about" element={<About />} />
             <Route path="/courses" element={<Courses />} />
             <Route path="/courses/:id" element={<CourseDetails />} />
+            <Route path="/users" element={<Users />} />
           </Route>
 
           <Route element={<SimpleLayout />}>

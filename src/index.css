@@ -52,7 +52,7 @@
     }
 
     .filter-container {
-        @apply w-[64.5%] flex gap-2 mx-auto p-6 rounded-xl mt-3 border-t-4 shadow-md border-t-teal-700
+        @apply w-[64.5%] flex gap-2 mx-auto p-6 rounded-xl mt-3 border-t-4 shadow-md border-t-teal-700 justify-around
     }
 
     .search-container {
@@ -60,7 +60,7 @@
     }
 
     .search-bar {
-        @apply bg-white border border-gray-200 px-4 py-2 rounded-xl shadow-xl shadow-gray-200/20 focus:outline-none focus:ring-2 focus:ring-blue-400
+        @apply w-full flex-1 min-w-0 bg-white border border-gray-200 px-4 py-2 rounded-xl shadow-xl shadow-gray-200/20 focus:outline-none focus:ring-2 focus:ring-blue-400;
     }
     .search-box {
         @apply py-2 px-2 rounded-xl font-bold
