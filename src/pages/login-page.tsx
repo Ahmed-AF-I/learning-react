@@ -3,6 +3,17 @@ import { useState } from "react";
 const Login = () => {
   const [userName, setUserName] = useState("");
   const [password, setPassword] = useState("");
+  const [error, setError] = useState("");
+
+  function handleSubmit(event: React.SubmitEvent<HTMLFormElement>) {
+    event.preventDefault();
+    // delete old errors
+    setError("");
+    if (userName.trim() === "" || password.trim() === "") {
+      setError("username & password cannot be empty!");
+      return;
+    }
+  };
 
   return (
     <main
@@ -15,7 +26,7 @@ const Login = () => {
         </h2>
         <p className="text-xs text-gray-900 pb-5 flex justify-center items-center">Enter your details to Login to your account</p>
 
-        <form onSubmit={(event) => event.preventDefault()} className="space-y-4">
+        <form onSubmit={handleSubmit} className="space-y-4">
           <div className="flex flex-col gap-1">
             <label htmlFor="username" className="text-sm font-medium text-gray-800">
               Username
@@ -44,6 +55,8 @@ const Login = () => {
             />
           </div>
 
+          {error && <p className="flex items-center justify-center bg-red-200 backdrop-blur-md shadow-2xl border border-red-300 rounded-md p-3 text-xs text-red-500 font-bold">{error}</p>}
+          
           <button
             type="submit"
             className="mt-2 w-full rounded-lg border border-white/40 bg-sky-600/90 py-2.5 font-semibold text-white shadow-md transition hover:bg-sky-600"
