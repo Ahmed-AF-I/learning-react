@@ -9,17 +9,22 @@ type User = {
 
 const Users = () => {
   const [users, setUsers] = useState<User[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
     fetch("https://fooapi.com/api/users")
       .then((res) => res.json())
-      .then((data) => setUsers(data.data));
+      .then((data) => {
+        setUsers(data.data);
+        setIsLoading(false);
+      });
   }, []);
 
   return (
     <>
       <main>
         <h1 className="text-4xl font-bold text-lime-400">Users</h1>
+        {isLoading && <p>Users is Loading...</p>}
         <section className="pl-2">
           {users.map((user) => (
             <div key={user.id}>
